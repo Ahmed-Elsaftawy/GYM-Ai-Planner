@@ -1,0 +1,65 @@
+:root[data-theme="light"] {
+  --bg: #f1f2f3;
+  --panel: #ffffff;
+  --panel2: #f8f8f8;
+  --line: #d4d4d4;
+  --muted: #666;
+  color: #191919;
+  background: var(--bg);
+}
+
+:root[data-theme="light"] body,
+:root[data-theme="light"] .main-area,
+:root[data-theme="light"] .home-page {
+  color: #191919;
+  background: var(--bg);
+}
+
+:root[data-theme="light"] .sidebar,
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .auth-card,
+:root[data-theme="light"] .feature-card,
+:root[data-theme="light"] .preference-card,
+:root[data-theme="light"] .contact-panel {
+  color: #191919;
+  border-color: #d4d4d4;
+  background-color: #fff;
+}
+
+:root[data-theme="light"] .topbar,
+:root[data-theme="light"] .search-box,
+:root[data-theme="light"] .readonly-field,
+:root[data-theme="light"] .community-compose-body > span,
+:root[data-theme="light"] .account-row,
+:root[data-theme="light"] .preference-selects .tabs {
+  color: #191919;
+  border-color: #d4d4d4;
+  background-color: #f7f7f7;
+}
+
+:root[data-theme="light"] .field input,
+:root[data-theme="light"] .field select,
+:root[data-theme="light"] .field textarea {
+  color: #191919;
+  border-color: #d4d4d4;
+  background: #fff;
+}
+
+:root[data-theme="light"] .page-title,
+:root[data-theme="light"] .card-heading,
+:root[data-theme="light"] .workout-row h3,
+:root[data-theme="light"] .plan-card h3 {
+  color: #191919;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] { --bg: #f1f2f3; --panel: #fff; --panel2: #f8f8f8; --line: #d4d4d4; --muted: #666; color: #191919; background: var(--bg); }
+  :root[data-theme="system"] body,
+  :root[data-theme="system"] .main-area,
+  :root[data-theme="system"] .home-page { color: #191919; background: var(--bg); }
+  :root[data-theme="system"] .sidebar,
+  :root[data-theme="system"] .card,
+  :root[data-theme="system"] .feature-card,
+  :root[data-theme="system"] .preference-card { color: #191919; border-color: #d4d4d4; background-color: #fff; }
+  :root[data-theme="system"] .topbar { color: #191919; border-color: #d4d4d4; background-color: #f7f7f7; }
+}

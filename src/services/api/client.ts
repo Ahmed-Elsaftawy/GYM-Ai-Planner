@@ -1,8 +1,6 @@
 import type { ApiEnvelope } from "../../types/api";
 
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL?.replace(/\/$/, "") ||
-  "https://gym-ai-planner-backend.vercel.app/";
+const API_BASE_URL = "https://gym-ai-planner-backend.vercel.app";
 const TOKEN_KEY = "ironpulse.token";
 const PROFILE_KEY = "ironpulse.profile";
 
